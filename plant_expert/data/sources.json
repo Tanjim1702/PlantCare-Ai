@@ -1,0 +1,12 @@
+{
+  "status": "Publisher-level references with URLs are provided. Rule notes identify the supporting references; verify locally relevant diagnostic guidance before real-world use.",
+  "sources": {
+    "S1": "University of California Statewide IPM Program - tomato pest management guidelines and pest notes (diseases and disorders)",
+    "S2": "Cornell University - Vegetable MD Online, tomato and potato disease fact sheets",
+    "S3": "Land-grant university extension fact sheets on tomato / potato diseases (e.g. Penn State Extension, University of Minnesota Extension)",
+    "S4": "Agrios, G. N. - Plant Pathology (general textbook reference)",
+    "S5": "UC Statewide IPM Program, Tomato Yellow Leaf Curl: symptoms, vector and management guidance. https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/",
+    "S6": "NC State Extension, Tomato Yellow Leaf Curl Virus Plant Disease Factsheet: pathogen, host range, symptoms and look-alike conditions. https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus",
+    "S7": "Agriculture Victoria, Tomato yellow leaf curl virus: symptoms, whitefly transmission and conditions that may be confused with TYLCV. https://agriculture.vic.gov.au/biosecurity/plant-diseases/vegetable-diseases/tomato-yellow-leaf-curl-virus"
+  }
+}

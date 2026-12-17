@@ -1,0 +1,623 @@
+{
+  "rule_base_version": "0.1",
+  "domain": "Tomato and potato (Solanaceae) foliar, fruit and wilt problems",
+  "review_status": "DRAFT - written from general plant-pathology knowledge; each rule must still be checked against the cited references (see sources.json) before any real-world use.",
+  "conventions": {
+    "naming": "suspect_* = symptom pattern matches; support_* = a second line of evidence agrees; diagnosis_* = supported and no encoded discriminator contradicts it; rec_* = cautious next-step category",
+    "priority": "Higher fires first in forward chaining and is tried first in backward chaining. Ties: more premises first, then rule id."
+  },
+  "rules": [
+    {
+      "id": "R01",
+      "if": [
+        "leaf_spots_present"
+      ],
+      "then": "foliar_spot_syndrome",
+      "priority": 10,
+      "sources": [
+        "S1"
+      ],
+      "note": "Derived syndrome: distinct spots or lesions on leaves."
+    },
+    {
+      "id": "R02",
+      "if": [
+        "wilting_present"
+      ],
+      "then": "wilt_syndrome",
+      "priority": 10,
+      "sources": [
+        "S1"
+      ],
+      "note": "Derived syndrome: plant or shoots wilting."
+    },
+    {
+      "id": "R03",
+      "if": [
+        "foliar_spot_syndrome",
+        "spots_concentric_rings"
+      ],
+      "then": "suspect_early_blight",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "note": "Target-like concentric rings in leaf spots are the classic early blight sign."
+    },
+    {
+      "id": "R04",
+      "if": [
+        "foliar_spot_syndrome",
+        "spots_start_lower_leaves",
+        "stem_lesions_dark"
+      ],
+      "then": "suspect_early_blight",
+      "priority": 5,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Alternative route: older-leaf spotting plus dark stem lesions when rings are not obvious."
+    },
+    {
+      "id": "R05",
+      "if": [
+        "suspect_early_blight",
+        "spots_start_lower_leaves"
+      ],
+      "then": "support_early_blight",
+      "priority": 10,
+      "sources": [
+        "S2"
+      ],
+      "note": "Early blight typically starts on older, lower leaves."
+    },
+    {
+      "id": "R06",
+      "if": [
+        "suspect_early_blight",
+        "humid_conditions"
+      ],
+      "then": "support_early_blight",
+      "priority": 5,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Humid or alternating wet/dry conditions favour the disease."
+    },
+    {
+      "id": "R07",
+      "if": [
+        "support_early_blight",
+        "not lesions_large_greasy_expanding",
+        "not white_fuzzy_growth_underside"
+      ],
+      "then": "diagnosis_early_blight",
+      "priority": 10,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Rapid greasy lesions or white growth point to late blight instead."
+    },
+    {
+      "id": "R08",
+      "if": [
+        "foliar_spot_syndrome",
+        "lesions_large_greasy_expanding"
+      ],
+      "then": "suspect_late_blight",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "note": "Large, water-soaked / greasy lesions that expand quickly."
+    },
+    {
+      "id": "R09",
+      "if": [
+        "white_fuzzy_growth_underside",
+        "spots_water_soaked"
+      ],
+      "then": "suspect_late_blight",
+      "priority": 5,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "White fuzzy sporulation on the underside of water-soaked lesions."
+    },
+    {
+      "id": "R10",
+      "if": [
+        "suspect_late_blight",
+        "cool_wet_weather"
+      ],
+      "then": "support_late_blight",
+      "priority": 10,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Cool, wet weather favours late blight."
+    },
+    {
+      "id": "R11",
+      "if": [
+        "suspect_late_blight",
+        "white_fuzzy_growth_underside"
+      ],
+      "then": "support_late_blight",
+      "priority": 8,
+      "sources": [
+        "S2"
+      ],
+      "note": "Visible sporulation supports the suspicion."
+    },
+    {
+      "id": "R12",
+      "if": [
+        "suspect_late_blight",
+        "rapid_spread"
+      ],
+      "then": "support_late_blight",
+      "priority": 5,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Very fast spread over days is characteristic."
+    },
+    {
+      "id": "R13",
+      "if": [
+        "support_late_blight",
+        "not spots_concentric_rings"
+      ],
+      "then": "diagnosis_late_blight",
+      "priority": 10,
+      "sources": [
+        "S2"
+      ],
+      "note": "Concentric rings point towards early blight; ask before concluding."
+    },
+    {
+      "id": "R14",
+      "if": [
+        "foliar_spot_syndrome",
+        "spots_small_numerous",
+        "spot_centers_gray_with_black_specks"
+      ],
+      "then": "suspect_septoria_leaf_spot",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "note": "Many small spots with grey centres and tiny dark specks."
+    },
+    {
+      "id": "R15",
+      "if": [
+        "suspect_septoria_leaf_spot",
+        "humid_conditions"
+      ],
+      "then": "support_septoria_leaf_spot",
+      "priority": 10,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Prolonged leaf wetness and humidity favour the disease."
+    },
+    {
+      "id": "R16",
+      "if": [
+        "suspect_septoria_leaf_spot",
+        "spots_start_lower_leaves"
+      ],
+      "then": "support_septoria_leaf_spot",
+      "priority": 8,
+      "sources": [
+        "S2"
+      ],
+      "note": "Usually begins on lower leaves."
+    },
+    {
+      "id": "R17",
+      "if": [
+        "support_septoria_leaf_spot",
+        "not fruit_spots_raised_scabby"
+      ],
+      "then": "diagnosis_septoria_leaf_spot",
+      "priority": 10,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Raised scabby fruit spots point to bacterial spot rather than Septoria."
+    },
+    {
+      "id": "R18",
+      "if": [
+        "foliar_spot_syndrome",
+        "spots_water_soaked",
+        "spots_angular_or_shot_hole"
+      ],
+      "then": "suspect_bacterial_spot",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "note": "Small water-soaked, angular spots that may drop out leaving holes."
+    },
+    {
+      "id": "R19",
+      "if": [
+        "suspect_bacterial_spot",
+        "warm_wet_weather"
+      ],
+      "then": "support_bacterial_spot",
+      "priority": 10,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Warm, wet, windy weather spreads the bacteria."
+    },
+    {
+      "id": "R20",
+      "if": [
+        "suspect_bacterial_spot",
+        "fruit_spots_raised_scabby"
+      ],
+      "then": "support_bacterial_spot",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "note": "Raised, scabby fruit spots accompany leaf symptoms."
+    },
+    {
+      "id": "R21",
+      "if": [
+        "support_bacterial_spot",
+        "not spot_centers_gray_with_black_specks"
+      ],
+      "then": "diagnosis_bacterial_spot",
+      "priority": 10,
+      "sources": [
+        "S2"
+      ],
+      "note": "Grey centres with dark specks point to Septoria instead."
+    },
+    {
+      "id": "R22",
+      "if": [
+        "wilt_syndrome",
+        "wilting_one_side_or_lower_leaves_first",
+        "yellowing_lower_leaves"
+      ],
+      "then": "suspect_fusarium_wilt",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "note": "Yellowing and wilting that starts low or on one side of the plant."
+    },
+    {
+      "id": "R23",
+      "if": [
+        "suspect_fusarium_wilt",
+        "vascular_browning"
+      ],
+      "then": "support_fusarium_wilt",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "note": "Brown vascular tissue when the lower stem is cut open."
+    },
+    {
+      "id": "R24",
+      "if": [
+        "suspect_fusarium_wilt",
+        "warm_soil"
+      ],
+      "then": "support_fusarium_wilt",
+      "priority": 5,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Warm soil favours the disease."
+    },
+    {
+      "id": "R25",
+      "if": [
+        "support_fusarium_wilt",
+        "not bacterial_ooze_in_water_test",
+        "not wilting_sudden_whole_plant"
+      ],
+      "then": "diagnosis_fusarium_wilt",
+      "priority": 10,
+      "sources": [
+        "S2"
+      ],
+      "note": "Bacterial ooze or very sudden collapse point to bacterial wilt."
+    },
+    {
+      "id": "R26",
+      "if": [
+        "wilt_syndrome",
+        "wilting_sudden_whole_plant"
+      ],
+      "then": "suspect_bacterial_wilt",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "note": "Rapid collapse of the whole plant."
+    },
+    {
+      "id": "R27",
+      "if": [
+        "suspect_bacterial_wilt",
+        "bacterial_ooze_in_water_test"
+      ],
+      "then": "support_bacterial_wilt",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "note": "Milky streaming from a cut stem placed in clear water."
+    },
+    {
+      "id": "R28",
+      "if": [
+        "suspect_bacterial_wilt",
+        "vascular_browning",
+        "warm_soil"
+      ],
+      "then": "support_bacterial_wilt",
+      "priority": 5,
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "note": "Brown vascular tissue in warm soil."
+    },
+    {
+      "id": "R29",
+      "if": [
+        "support_bacterial_wilt",
+        "not yellowing_lower_leaves"
+      ],
+      "then": "diagnosis_bacterial_wilt",
+      "priority": 10,
+      "sources": [
+        "S2"
+      ],
+      "note": "Gradual lower-leaf yellowing points to Fusarium wilt."
+    },
+    {
+      "id": "R30",
+      "if": [
+        "fruit_blossom_end_dark_sunken"
+      ],
+      "then": "suspect_blossom_end_rot",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "note": "Dark, sunken, leathery patch at the blossom end of fruit."
+    },
+    {
+      "id": "R31",
+      "if": [
+        "suspect_blossom_end_rot",
+        "irregular_watering"
+      ],
+      "then": "support_blossom_end_rot",
+      "priority": 10,
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "note": "Irregular watering is a commonly cited contributing factor (non-infectious disorder)."
+    },
+    {
+      "id": "R32",
+      "if": [
+        "support_blossom_end_rot",
+        "not fruit_spots_raised_scabby"
+      ],
+      "then": "diagnosis_blossom_end_rot",
+      "priority": 10,
+      "sources": [
+        "S1"
+      ],
+      "note": "Raised scabby spots suggest an infectious cause."
+    },
+    {
+      "id": "R33",
+      "if": [
+        "diagnosis_late_blight"
+      ],
+      "then": "rec_urgent_confirmation",
+      "priority": 20,
+      "sources": [
+        "S2"
+      ],
+      "note": "Fast-spreading disease: prompt expert confirmation."
+    },
+    {
+      "id": "R34",
+      "if": [
+        "diagnosis_fusarium_wilt"
+      ],
+      "then": "rec_isolate_and_confirm",
+      "priority": 20,
+      "sources": [
+        "S2"
+      ],
+      "note": "Soil-borne: avoid spreading soil and tools; confirm."
+    },
+    {
+      "id": "R35",
+      "if": [
+        "diagnosis_bacterial_wilt"
+      ],
+      "then": "rec_isolate_and_confirm",
+      "priority": 20,
+      "sources": [
+        "S2"
+      ],
+      "note": "Soil-borne: avoid spreading soil and tools; confirm."
+    },
+    {
+      "id": "R36",
+      "if": [
+        "diagnosis_early_blight"
+      ],
+      "then": "rec_foliar_sanitation",
+      "priority": 20,
+      "sources": [
+        "S2"
+      ],
+      "note": "Leaf disease: sanitation and cultural practices, confirm first."
+    },
+    {
+      "id": "R37",
+      "if": [
+        "diagnosis_septoria_leaf_spot"
+      ],
+      "then": "rec_foliar_sanitation",
+      "priority": 20,
+      "sources": [
+        "S2"
+      ],
+      "note": "Leaf disease: sanitation and cultural practices, confirm first."
+    },
+    {
+      "id": "R38",
+      "if": [
+        "diagnosis_bacterial_spot"
+      ],
+      "then": "rec_foliar_sanitation",
+      "priority": 20,
+      "sources": [
+        "S2"
+      ],
+      "note": "Leaf/fruit disease: sanitation and cultural practices, confirm first."
+    },
+    {
+      "id": "R39",
+      "if": [
+        "diagnosis_blossom_end_rot"
+      ],
+      "then": "rec_cultural_review",
+      "priority": 20,
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "note": "Physiological disorder: review watering and soil factors."
+    },
+    {
+      "id": "R40",
+      "if": [
+        "leaves_curl_upward_inward",
+        "young_leaves_interveinal_yellowing"
+      ],
+      "then": "suspect_tomato_yellow_leaf_curl",
+      "priority": 10,
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "note": "Upward leaf curling together with interveinal or marginal yellowing on young tomato leaves is a characteristic TYLCV symptom pattern."
+    },
+    {
+      "id": "R41",
+      "if": [
+        "suspect_tomato_yellow_leaf_curl",
+        "leaves_small_crumpled"
+      ],
+      "then": "support_tomato_yellow_leaf_curl",
+      "priority": 8,
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "note": "Small, crumpled or distorted leaves provide additional support for the symptom-based suspicion."
+    },
+    {
+      "id": "R42",
+      "if": [
+        "suspect_tomato_yellow_leaf_curl",
+        "plant_stunted",
+        "internodes_shortened"
+      ],
+      "then": "support_tomato_yellow_leaf_curl",
+      "priority": 9,
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "note": "Stunting together with shortened internodes and erect/bushy growth is another supporting symptom combination."
+    },
+    {
+      "id": "R43",
+      "if": [
+        "suspect_tomato_yellow_leaf_curl",
+        "whiteflies_observed"
+      ],
+      "then": "support_tomato_yellow_leaf_curl",
+      "priority": 5,
+      "sources": [
+        "S5",
+        "S7"
+      ],
+      "note": "Whiteflies (Bemisia tabaci complex) are known vectors of TYLCV. Their presence supports epidemiological suspicion but does not prove infection."
+    },
+    {
+      "id": "R44",
+      "if": [
+        "support_tomato_yellow_leaf_curl",
+        "flower_drop"
+      ],
+      "then": "diagnosis_tomato_yellow_leaf_curl",
+      "priority": 10,
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "note": "Flower abortion/drop alongside the characteristic leaf pattern and supporting plant or vector evidence strengthens a likely-match conclusion."
+    },
+    {
+      "id": "R45",
+      "if": [
+        "diagnosis_tomato_yellow_leaf_curl"
+      ],
+      "then": "rec_viral_confirmation",
+      "priority": 10,
+      "sources": [
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "note": "A suspected viral disease should be confirmed through an agricultural extension service or plant diagnostic laboratory; do not treat this rule-based result as laboratory confirmation."
+    }
+  ]
+}

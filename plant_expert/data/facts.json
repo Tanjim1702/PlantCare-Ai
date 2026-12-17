@@ -1,0 +1,192 @@
+{
+  "observations": {
+    "leaf_spots_present": {
+      "category": "Leaf symptoms",
+      "label": "leaf spots present",
+      "question": "Are there distinct spots or lesions on the leaves?"
+    },
+    "spots_concentric_rings": {
+      "category": "Leaf symptoms",
+      "label": "spots have concentric rings",
+      "question": "Do the leaf spots show concentric rings, like a target or bull's-eye?"
+    },
+    "spots_start_lower_leaves": {
+      "category": "Leaf symptoms",
+      "label": "spotting started on the lower/older leaves",
+      "question": "Did the spotting start on the lower (older) leaves?"
+    },
+    "spots_small_numerous": {
+      "category": "Leaf symptoms",
+      "label": "spots are small and numerous",
+      "question": "Are the spots small (a few millimetres) and very numerous?"
+    },
+    "spot_centers_gray_with_black_specks": {
+      "category": "Leaf symptoms",
+      "label": "spot centres are grey with tiny dark specks",
+      "question": "Do the spot centres look grey or tan, with tiny dark specks (visible with a hand lens)?"
+    },
+    "spots_water_soaked": {
+      "category": "Leaf symptoms",
+      "label": "spots look water-soaked",
+      "question": "Do the spots or lesions look dark and water-soaked?"
+    },
+    "spots_angular_or_shot_hole": {
+      "category": "Leaf symptoms",
+      "label": "spots are angular or leave holes",
+      "question": "Are the spots angular (limited by leaf veins), or have some dropped out leaving small holes?"
+    },
+    "lesions_large_greasy_expanding": {
+      "category": "Leaf symptoms",
+      "label": "large greasy lesions expanding quickly",
+      "question": "Are there large, greasy-looking lesions that are expanding quickly?"
+    },
+    "white_fuzzy_growth_underside": {
+      "category": "Leaf symptoms",
+      "label": "white fuzzy growth on leaf underside",
+      "question": "Is there white, fuzzy growth on the underside of affected leaves?"
+    },
+    "stem_lesions_dark": {
+      "category": "Stem and fruit symptoms",
+      "label": "dark lesions on stems",
+      "question": "Are there dark lesions on the stems?"
+    },
+    "fruit_spots_raised_scabby": {
+      "category": "Stem and fruit symptoms",
+      "label": "fruit has raised, scabby spots",
+      "question": "Do the fruits have small raised, scabby spots?"
+    },
+    "fruit_blossom_end_dark_sunken": {
+      "category": "Stem and fruit symptoms",
+      "label": "dark sunken patch at the blossom end of fruit",
+      "question": "Do fruits have a dark, sunken, leathery patch at the blossom end (opposite the stem)?"
+    },
+    "wilting_present": {
+      "category": "Wilting symptoms",
+      "label": "plant is wilting",
+      "question": "Is the plant (or part of it) wilting?"
+    },
+    "wilting_one_side_or_lower_leaves_first": {
+      "category": "Wilting symptoms",
+      "label": "wilting started on one side or on lower leaves",
+      "question": "Did the wilting start on one side of the plant, or on the lower leaves first?"
+    },
+    "yellowing_lower_leaves": {
+      "category": "Wilting symptoms",
+      "label": "lower leaves are yellowing",
+      "question": "Are the lower leaves turning yellow?"
+    },
+    "wilting_sudden_whole_plant": {
+      "category": "Wilting symptoms",
+      "label": "whole plant wilted suddenly",
+      "question": "Did the whole plant wilt suddenly, over a few days, without much yellowing first?"
+    },
+    "vascular_browning": {
+      "category": "Wilting symptoms",
+      "label": "brown vascular tissue in cut stem",
+      "question": "When the lower stem is cut lengthwise, is the inner tissue brown?"
+    },
+    "bacterial_ooze_in_water_test": {
+      "category": "Wilting symptoms",
+      "label": "milky ooze in a cut-stem water test",
+      "question": "If a cut stem section is held in clear water, does milky fluid stream from it?"
+    },
+    "humid_conditions": {
+      "category": "Environment and care",
+      "label": "humid conditions",
+      "question": "Have conditions been humid, with long periods of leaf wetness?"
+    },
+    "cool_wet_weather": {
+      "category": "Environment and care",
+      "label": "cool, wet weather",
+      "question": "Has the weather recently been cool and wet?"
+    },
+    "warm_wet_weather": {
+      "category": "Environment and care",
+      "label": "warm, wet weather",
+      "question": "Has the weather recently been warm and wet (rain or heavy irrigation)?"
+    },
+    "warm_soil": {
+      "category": "Environment and care",
+      "label": "warm soil",
+      "question": "Has the soil been warm?"
+    },
+    "irregular_watering": {
+      "category": "Environment and care",
+      "label": "irregular watering",
+      "question": "Has watering been irregular (long dry spells followed by heavy watering)?"
+    },
+    "rapid_spread": {
+      "category": "Environment and care",
+      "label": "disease spread very fast",
+      "question": "Has the problem spread across many plants within a few days?"
+    },
+    "leaves_curl_upward_inward": {
+      "category": "Leaf symptoms",
+      "label": "leaves curl upward and inward",
+      "question": "Are the younger tomato leaves curling upward and inward?"
+    },
+    "young_leaves_interveinal_yellowing": {
+      "category": "Leaf symptoms",
+      "label": "young leaves show yellowing between the veins",
+      "question": "Do the young leaves show yellowing between the veins or along the margins?"
+    },
+    "leaves_small_crumpled": {
+      "category": "Leaf symptoms",
+      "label": "leaves are unusually small and crumpled",
+      "question": "Are the new leaves smaller than normal and crumpled or wrinkled?"
+    },
+    "plant_stunted": {
+      "category": "Whole-plant symptoms",
+      "label": "plant growth is stunted",
+      "question": "Is the tomato plant noticeably shorter or less vigorous than healthy plants of the same age?"
+    },
+    "internodes_shortened": {
+      "category": "Whole-plant symptoms",
+      "label": "stems have shortened spaces between leaves (short internodes)",
+      "question": "Are the spaces between leaves on the stem unusually short?"
+    },
+    "flower_drop": {
+      "category": "Flower and fruit symptoms",
+      "label": "flowers drop before setting fruit",
+      "question": "Are flowers drying up or falling before they form fruit?"
+    },
+    "whiteflies_observed": {
+      "category": "Pest and vector observations",
+      "label": "whiteflies are present on the plant",
+      "question": "When the plant is disturbed, do small white insects fly up from the undersides of leaves?"
+    }
+  },
+  "derived": {
+    "foliar_spot_syndrome": "leaf-spot syndrome (spots on leaves)",
+    "wilt_syndrome": "wilt syndrome",
+    "suspect_early_blight": "early blight is suspected (symptom match)",
+    "support_early_blight": "early blight is supported by further evidence",
+    "diagnosis_early_blight": "early blight is a likely match",
+    "suspect_late_blight": "late blight is suspected (symptom match)",
+    "support_late_blight": "late blight is supported by further evidence",
+    "diagnosis_late_blight": "late blight is a likely match",
+    "suspect_septoria_leaf_spot": "Septoria leaf spot is suspected (symptom match)",
+    "support_septoria_leaf_spot": "Septoria leaf spot is supported by further evidence",
+    "diagnosis_septoria_leaf_spot": "Septoria leaf spot is a likely match",
+    "suspect_bacterial_spot": "bacterial spot is suspected (symptom match)",
+    "support_bacterial_spot": "bacterial spot is supported by further evidence",
+    "diagnosis_bacterial_spot": "bacterial spot is a likely match",
+    "suspect_fusarium_wilt": "Fusarium wilt is suspected (symptom match)",
+    "support_fusarium_wilt": "Fusarium wilt is supported by further evidence",
+    "diagnosis_fusarium_wilt": "Fusarium wilt is a likely match",
+    "suspect_bacterial_wilt": "bacterial wilt is suspected (symptom match)",
+    "support_bacterial_wilt": "bacterial wilt is supported by further evidence",
+    "diagnosis_bacterial_wilt": "bacterial wilt is a likely match",
+    "suspect_blossom_end_rot": "blossom end rot is suspected (symptom match)",
+    "support_blossom_end_rot": "blossom end rot is supported by further evidence",
+    "diagnosis_blossom_end_rot": "blossom end rot is a likely match",
+    "rec_urgent_confirmation": "next step: urgent expert confirmation",
+    "rec_isolate_and_confirm": "next step: isolate and confirm",
+    "rec_foliar_sanitation": "next step: sanitation and confirmation",
+    "rec_cultural_review": "next step: review cultural practices",
+    "suspect_tomato_yellow_leaf_curl": "Tomato yellow leaf curl is suspected from the leaf symptom pattern",
+    "support_tomato_yellow_leaf_curl": "Tomato yellow leaf curl is supported by additional plant symptoms or vector evidence",
+    "diagnosis_tomato_yellow_leaf_curl": "Tomato yellow leaf curl is a likely match",
+    "rec_viral_confirmation": "next step: confirm suspected viral disease and seek local extension advice"
+  }
+}

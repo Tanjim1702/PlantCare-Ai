@@ -1,0 +1,84 @@
+{
+  "disclaimer": "Educational prototype. Results are likely matches from a small draft rule base, not confirmed diagnoses. Confirm with a local agricultural extension service or plant diagnostic laboratory before acting.",
+  "diseases": [
+    {
+      "key": "early_blight",
+      "name": "Early blight",
+      "type": "fungal",
+      "suspect": "suspect_early_blight",
+      "support": "support_early_blight",
+      "diagnosis": "diagnosis_early_blight",
+      "distinguish": "Concentric-ring spots on older leaves, slower progress; late blight lesions are greasy, larger and may show white growth."
+    },
+    {
+      "key": "late_blight",
+      "name": "Late blight",
+      "type": "oomycete",
+      "suspect": "suspect_late_blight",
+      "support": "support_late_blight",
+      "diagnosis": "diagnosis_late_blight",
+      "distinguish": "Large greasy lesions, fast spread in cool wet weather, white growth on leaf underside; no concentric rings."
+    },
+    {
+      "key": "septoria_leaf_spot",
+      "name": "Septoria leaf spot",
+      "type": "fungal",
+      "suspect": "suspect_septoria_leaf_spot",
+      "support": "support_septoria_leaf_spot",
+      "diagnosis": "diagnosis_septoria_leaf_spot",
+      "distinguish": "Many small spots with grey centres and tiny dark specks; fruit not normally spotted."
+    },
+    {
+      "key": "bacterial_spot",
+      "name": "Bacterial spot",
+      "type": "bacterial",
+      "suspect": "suspect_bacterial_spot",
+      "support": "support_bacterial_spot",
+      "diagnosis": "diagnosis_bacterial_spot",
+      "distinguish": "Small angular water-soaked spots, possible shot-holes, raised scabby fruit spots; no grey centres with specks."
+    },
+    {
+      "key": "fusarium_wilt",
+      "name": "Fusarium wilt",
+      "type": "fungal (soil-borne)",
+      "suspect": "suspect_fusarium_wilt",
+      "support": "support_fusarium_wilt",
+      "diagnosis": "diagnosis_fusarium_wilt",
+      "distinguish": "Lower-leaf yellowing and one-sided wilting with brown vascular tissue; no bacterial ooze."
+    },
+    {
+      "key": "bacterial_wilt",
+      "name": "Bacterial wilt",
+      "type": "bacterial (soil-borne)",
+      "suspect": "suspect_bacterial_wilt",
+      "support": "support_bacterial_wilt",
+      "diagnosis": "diagnosis_bacterial_wilt",
+      "distinguish": "Sudden whole-plant collapse, little yellowing, milky ooze in the water test."
+    },
+    {
+      "key": "blossom_end_rot",
+      "name": "Blossom end rot",
+      "type": "physiological (non-infectious)",
+      "suspect": "suspect_blossom_end_rot",
+      "support": "support_blossom_end_rot",
+      "diagnosis": "diagnosis_blossom_end_rot",
+      "distinguish": "Dark sunken patch at the blossom end of fruit linked to uneven watering; not an infection."
+    },
+    {
+      "key": "tomato_yellow_leaf_curl",
+      "name": "Tomato yellow leaf curl disease (TYLCV)",
+      "type": "viral",
+      "suspect": "suspect_tomato_yellow_leaf_curl",
+      "support": "support_tomato_yellow_leaf_curl",
+      "diagnosis": "diagnosis_tomato_yellow_leaf_curl",
+      "distinguish": "Young leaves are small, crumpled and curl upward/inward, often with yellowing between veins or at margins. Plants may be stunted with shortened internodes and flower drop. Whiteflies are a known vector, but their presence alone does not diagnose the virus. Physiological leaf roll and nutrient deficiencies can look similar; laboratory or extension confirmation is needed."
+    }
+  ],
+  "recommendations": {
+    "rec_urgent_confirmation": "Late blight can spread very quickly in cool, wet weather. Contact a local agricultural extension service or plant clinic promptly to confirm the diagnosis and to ask which management options are appropriate and permitted in your area.",
+    "rec_isolate_and_confirm": "Wilt diseases of this kind can persist in soil and plant debris. Avoid moving soil, water or tools from the affected plants to healthy ones, and have a sample confirmed by an extension service or diagnostic laboratory before choosing any control measure.",
+    "rec_foliar_sanitation": "Leaf and fruit diseases of this kind are usually managed through sanitation and cultural practices. Check local extension guidance, and confirm the diagnosis before choosing any product.",
+    "rec_cultural_review": "This looks like a physiological (non-infectious) disorder rather than an infection. Review how consistently the plants are watered and discuss soil factors with local extension guidance before treating.",
+    "rec_viral_confirmation": "This symptom pattern may indicate a viral disease such as TYLCV. Avoid moving potentially infected seedlings, and contact a local agricultural extension service or plant diagnostic laboratory for confirmation and locally appropriate management advice. Whitefly presence is supporting context, not proof of infection; do not apply a pesticide solely because this rule-based system suggests TYLCV."
+  }
+}
